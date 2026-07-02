@@ -1,4 +1,4 @@
-# Launcher Mods Updater [PC VERSION]
+# Launcher Mods Updater [WINDOWS VERSION]
 
 Desktop-приложение на Python + PySide6 для обновления модов Minecraft.
 
